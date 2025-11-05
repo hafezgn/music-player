@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verdant vibe</title>
+  <link rel="stylesheet" href="mycss.css" />
+
+  <!-- React and ReactDOM from CDN -->
+<script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+
+
+</head>
+<body>
+ <div id="root"></div>
+
+  
+  
+  <video autoplay muted loop id="vid">
+    <source src="theme.mp4" type="video/mp4" />
+  </video>
+
+  <header class="topbar">
+    <h1>Verdant vibe</h1>
+    <input type="text" id="search" placeholder="what are you looking for?" />
+   <header class="navbar">
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Library</a></li>
+      <li><a href="#">Playlists</a></li>
+      <li><a href="#">Search</a></li>
+    </ul>
+  </nav>
+</header>
+
+  </header>
+
+  <main>
+    <aside class="sidebar">
+  <h2>🎵 Your Library</h2>
+  <ul>
+    <li><button  id="ForYou" data-filter="for-you">✨ For You</button></li>
+    <li><button id="Trending" data-filter="trending">🔥 Trending</button></li>
+    <li><button id="Favorites" data-filter="favorites">❤️ Favorites</button></li>
+  </ul>
+</aside>
+
+
+
+    <section class="content">
+      <h2>Tracks</h2>
+      <div id="track-list" class="track-list"></div>
+    </section>
+
+    <aside class="queue">
+      <h2>Next songs</h2>
+      <div id="queue-list" class="queue-list"></div>
+    </aside>
+  </main>
+
+<footer class="player">
+  <!-- Controls -->
+  <div class="controls">
+    <button id="prev">⏮</button>
+    <button id="play-pause">▶</button>
+    <button id="next">⏭</button>
+  </div>
+
+  <!-- Progress Bar -->
+  <div class="progress">
+    <span id="current-time">0:00</span>
+    <input type="range" id="seek" min="0" value="0" step="1">
+    <span id="duration">0:00</span>
+  </div>
+
+  <!-- Volume -->
+  <div class="volume">
+    <button id="mute-toggle">🔊</button>
+    <input type="range" id="volume" min="0" max="1" step="0.01" value="0.9">
+  </div>
+
+  <!-- Hidden audio element -->
+  <audio id="audio" preload="metadata"></audio>
+</footer>
+
+
+
+
+<footer id="footer"><ul>
+  <li>contact us</li>
+  <li>faq</li>
+  <li><a href="#about-us">about us</a></li>
+  <li><a href="https://hamyaram.com/">more from us</a></li>
+</ul>
+</footer>
+<section id="about-us">
+  <h2>about us</h2>
+    <p>
+    At <strong>Verdant Vibe</strong>, music isn't just sound — it's energy, color, and motion.  
+    We believe every track carries its own shade of green: growth, balance, and raw vitality.  
+    Our player is designed to capture that spirit, wrapping your listening experience in an atmosphere that's sleek, bold, and alive.
+  </p>
+  <p>
+    Green for life. Black for depth. Together, they create the pulse of <strong>Verdant Vibe</strong> — your personal gateway to rhythm, discovery, and pure sonic freedom.  
+    Whether you're vibing alone at midnight or sharing beats with the world, Verdant Vibe is here to make your soundtrack unforgettable.
+  </p>
+</section>
+<script src="myjs.js"></script>
+
+</body>
+</html>
+
